@@ -1,0 +1,234 @@
+{
+  "players": [
+    {
+      "name": "K",
+      "id": "A",
+      "position": 9,
+      "money": 1785,
+      "inJail": false,
+      "propertiesOwned": [
+        {
+          "name": "Shek O",
+          "price": 400,
+          "bought": true,
+          "rent": 10,
+          "text": {},
+          "tileNumber": 6
+        },
+        {
+          "name": "Tai O",
+          "price": 600,
+          "bought": true,
+          "rent": 25,
+          "text": {},
+          "tileNumber": 19
+        },
+        {
+          "name": "Tai Po",
+          "price": 500,
+          "bought": true,
+          "rent": 25,
+          "text": {},
+          "tileNumber": 14
+        },
+        {
+          "name": "Tsing Yi",
+          "price": 400,
+          "bought": true,
+          "rent": 15,
+          "text": {},
+          "tileNumber": 9
+        }
+      ],
+      "jailTime": 0,
+      "bankrupt": false,
+      "text": {}
+    },
+    {
+      "name": "Sid",
+      "id": "B",
+      "position": 1,
+      "money": 1650,
+      "inJail": false,
+      "propertiesOwned": [
+        {
+          "name": "Stanley",
+          "price": 600,
+          "bought": true,
+          "rent": 60,
+          "text": {},
+          "tileNumber": 4
+        },
+        {
+          "name": "Tsing Yi",
+          "price": 400,
+          "bought": true,
+          "rent": 15,
+          "text": {},
+          "tileNumber": 9
+        },
+        {
+          "name": "Sai Kung",
+          "price": 400,
+          "bought": true,
+          "rent": 10,
+          "text": {},
+          "tileNumber": 16
+        },
+        {
+          "name": "Yuen Long",
+          "price": 400,
+          "bought": true,
+          "rent": 25,
+          "text": {},
+          "tileNumber": 17
+        },
+        {
+          "name": "Central",
+          "price": 800,
+          "bought": true,
+          "rent": 90,
+          "text": {},
+          "tileNumber": 1
+        }
+      ],
+      "jailTime": 0,
+      "bankrupt": false,
+      "text": {}
+    },
+    {
+      "name": "Rai",
+      "id": "C",
+      "position": 5,
+      "money": 1910,
+      "inJail": false,
+      "propertiesOwned": [
+        {
+          "name": "Mong Kok",
+          "price": 500,
+          "bought": true,
+          "rent": 40,
+          "text": {},
+          "tileNumber": 7
+        },
+        {
+          "name": "Central",
+          "price": 800,
+          "bought": true,
+          "rent": 90,
+          "text": {},
+          "tileNumber": 1
+        },
+        {
+          "name": "Yuen Long",
+          "price": 400,
+          "bought": true,
+          "rent": 25,
+          "text": {},
+          "tileNumber": 17
+        },
+        {
+          "name": "Wan Chai",
+          "price": 700,
+          "bought": true,
+          "rent": 65,
+          "text": {},
+          "tileNumber": 2
+        }
+      ],
+      "jailTime": 0,
+      "bankrupt": false,
+      "text": {}
+    },
+    {
+      "name": "Raynell",
+      "id": "D",
+      "position": 0,
+      "money": 3505,
+      "inJail": false,
+      "propertiesOwned": [
+        {
+          "name": "Tuen Mun",
+          "price": 400,
+          "bought": true,
+          "rent": 20,
+          "text": {},
+          "tileNumber": 13
+        },
+        {
+          "name": "Sai Kung",
+          "price": 400,
+          "bought": true,
+          "rent": 10,
+          "text": {},
+          "tileNumber": 16
+        }
+      ],
+      "jailTime": 0,
+      "bankrupt": false,
+      "text": {}
+    }
+  ],
+  "propertyList": {
+    "16": [
+      "Sai Kung",
+      "400",
+      "10"
+    ],
+    "1": [
+      "Central",
+      "800",
+      "90"
+    ],
+    "17": [
+      "Yuen Long",
+      "400",
+      "25"
+    ],
+    "2": [
+      "Wan Chai",
+      "700",
+      "65"
+    ],
+    "19": [
+      "Tai O",
+      "600",
+      "25"
+    ],
+    "4": [
+      "Stanley",
+      "600",
+      "60"
+    ],
+    "6": [
+      "Shek O",
+      "400",
+      "10"
+    ],
+    "7": [
+      "Mong Kok",
+      "500",
+      "40"
+    ],
+    "9": [
+      "Tsing Yi",
+      "400",
+      "15"
+    ],
+    "11": [
+      "Osaka",
+      "600",
+      "60"
+    ],
+    "13": [
+      "Tuen Mun",
+      "400",
+      "20"
+    ],
+    "14": [
+      "Tai Po",
+      "500",
+      "25"
+    ]
+  }
+}
